@@ -10,7 +10,7 @@
         "content-script.js"
       ],
       "matches": [
-        "https://www.youtube.com/"
+        "https://www.youtube.com/*"
       ]
     }
   ]
